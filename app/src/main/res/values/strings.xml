@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">PulseNow</string>
+    <string name="read_more">Ver más</string>
+    <string name="news_image_cd">Imagen de la noticia</string>
+    <string name="no_internet">Sin conexión. Revisa tu red.</string>
+    <string name="welcome_title">¡Bienvenido a PulseNow! 📰</string>
+    <string name="welcome_subtitle">Noticias de Chile en tiempo real</string>
+    <string name="featured_headlines">Titulares Destacados</string>
+    <string name="origin_chile">Chile</string>
+    <string name="origin_international">Internacional</string>
+    <string name="updating_news">Actualizando noticias…</string>
+    <string name="open_in_source">Leer en la fuente</string>
+    <string name="share_news">Compartir</string>
+    <string name="published_ago">Publicado hace %1$s</string>
+    <string name="article_author">Artículo publicado por: %1$s</string>
+    <string name="share_message">Revisa esta noticia desde PulseNow: %1$s</string>
+    <string name="missing_description">Descripción no disponible</string>
+    <string name="missing_url">Enlace no disponible</string>
+</resources>
